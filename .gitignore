@@ -1,0 +1,26 @@
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Logs
+*.log
+
+# Personal files
+personal/
+private/
+drafts/
+
+# Backup files
+*.bak
+*.backup

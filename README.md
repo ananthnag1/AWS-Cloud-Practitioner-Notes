@@ -1,2 +1,26 @@
 # AWS-Cloud-Practitioner-Notes
-AWS-Cloud-Practitioner-Notes
+
+1. [Introduction](./notes/01-Introduction.md)
+2. [Slides Download](./notes/02-Slides-Download.md)
+3. [What is cloud computing](./notes/03-What-is-cloud-computing.md)
+4. [IAM - Identity & Access Management](./notes/04-IAM.md)
+5. [EC2 - Elastic Compute Cloud](./notes/05-EC2.md)
+6. [EC2 instance storage](./notes/06-EC2-instance-storage.md)
+7. [ELB & ASG - Elastic Load Balancing & Auto Scaling Groups](./notes/07-ELB-ASG.md)
+8. [Amazon S3](./notes/08-Amazon-S3.md)
+9. [Database & Analytics](./notes/09-Database-Analytics.md)
+10. [Other Compute Services : EC2, Lambda, Batch, Light Sail](./notes/10-Other-Compute-Services.md)
+11. [Deployment & Managing Infrastructure at Scale](./notes/11-Deployment-Managing-Infrastructure.md)
+12. [Leveraging the AWS global Infrastructure](./notes/12-AWS-Global-Infrastructure.md)
+13. [Cloud Integrations](./notes/13-Cloud-Integrations.md)
+14. [Cloud Monitoring](./notes/14-Cloud-Monitoring.md)
+15. [VPC & Networking](./notes/15-VPC-Networking.md)
+16. [Security & Compliance](./notes/16-Security-Compliance.md)
+17. [Machine Learning](./notes/17-Machine-Learning.md)
+18. [Account Management, Billing & Support](./notes/18-Account-Management-Billing-Support.md)
+19. [Advanced Identity](./notes/19-Advanced-Identity.md)
+20. [Other Services](./notes/20-Other-Services.md)
+21. [AWS Architecting & Ecosystem](./notes/21-AWS-Architecting-Ecosystem.md)
+22. [Preparing for Exam + Practice Exam - AWS Certified Cloud Practitioner Exam](./notes/22-Preparing-for-Exam.md)
+23. [Congratulation - AWS Certified Cloud Practitioner](./notes/23-Congratulation.md)
+
